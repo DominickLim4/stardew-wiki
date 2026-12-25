@@ -1,0 +1,175 @@
+{
+ "missoes": {
+  "1": "Encontre o feiticeiro",
+  "2": "O Misterioso Qi",
+  "3": "O Misterioso Qi",
+  "4": "O misterioso Qi",
+  "5": "O misterioso Qi",
+  "7": "Criando animais",
+  "8": "Avanço",
+  "9": "Apresentações",
+  "11": "Forja antecipada",
+  "12": "Fusão",
+  "13": "À praia",
+  "14": "Explorar a mina",
+  "16": "Iniciação",
+  "17": "Mais fundo na mina",
+  "18": "Até o fundo?",
+  "19": "Chave de Crânio",
+  "20": "Desafio do Qi",
+  "21": "Pedido de Marnie",
+  "22": "Caçarola de Peixe",
+  "24": "Arqueologia",
+  "25": "Como ganhar amigos",
+  "26": "Infestação por \"ratos\"",
+  "27": "Caminho bloqueado",
+  "28": "Talismã das trevas",
+  "29": "Recado Estranho",
+  "30": "Recado Misterioso",
+  "31": "Um Mistério do Inverno",
+  "100": "Machado perdido da Robin",
+  "101": "Pedido da Jodi",
+  "102": "\"Shorts\" do prefeito",
+  "103": "Pam está com sede",
+  "104": "Pesquisa de Plantações",
+  "105": "Remédio de Joelho",
+  "106": "Agrado de Vaca",
+  "107": "Cesto de Mirtilos",
+  "108": "Esculpindo Abóboras",
+  "109": "Caça à Lula",
+  "110": "Tentativa do Clint",
+  "111": "Um reagente negro",
+  "112": "Um favor ao Clint",
+  "113": "Pedido da Robin",
+  "114": "Guisado de peixe",
+  "115": "Frutas frescas",
+  "116": "Presente da vovó",
+  "117": "Bilhete do Pierre",
+  "118": "Pesquisa aquática",
+  "119": "Um soldado do caramba",
+  "120": "Vontade do prefeito",
+  "121": "Precisa-se: Lagosta",
+  "122": "Pam precisa de energia",
+  "123": "Cajado do Poder",
+  "124": "Pegue um Ófis",
+  "125": "Espíritos exóticos",
+  "130": "A Esposa do Pirata",
+  "132": "Começando",
+  "133": "Alimentando os Animais",
+  "134": "O Toco Gigante"
+ },
+ "pedidos": {
+  "Robin": [
+   "Projeto da Robin",
+   "Robin's Project"
+  ],
+  "Robin2": [
+   "Missão de Recursos da Robin",
+   "Robin's Resource Rush"
+  ],
+  "Demetrius": [
+   "Superpopulação Aquática",
+   "Aquatic Overpopulation"
+  ],
+  "Demetrius2": [
+   "Equilíbrio do Bioma",
+   "Biome Balance"
+  ],
+  "Linus": [
+   "Limpeza da Comunidade",
+   "Community Cleanup"
+  ],
+  "Emily": [
+   "Rejuvenescimento por Pedras",
+   "Rock Rejuvenation"
+  ],
+  "Gunther": [
+   "Fragmentos do Passado",
+   "Fragments of the past"
+  ],
+  "Pam": [
+   "O Negócio Forte",
+   "The Strong Stuff"
+  ],
+  "Gus": [
+   "O Omelete Famoso do Gus",
+   "Gus' Famous Omelet"
+  ],
+  "Pierre": [
+   "Produtos de Luxo do Pierre",
+   "Pierre's Prime Produce"
+  ],
+  "Lewis": [
+   "Pedido de Plantas",
+   "Crop Order"
+  ],
+  "Willy": [
+   "Procuro Insetos Suculentos!",
+   "Juicy Bugs Wanted!"
+  ],
+  "Willy2": [
+   "Peixes Tropicais",
+   "Tropical Fish"
+  ],
+  "Wizard": [
+   "Uma Substância Curiosa",
+   "A Curious Substance"
+  ],
+  "Wizard2": [
+   "Gosma Prismática",
+   "Prismatic Jelly"
+  ],
+  "Caroline": [
+   "Ingredientes da Ilha",
+   "Island Ingredients"
+  ],
+  "Clint": [
+   "Patrulha da Caverna",
+   "Cave Patrol"
+  ],
+  "Evelyn": [
+   "Presentes para o George",
+   "Gifts for George"
+  ],
+  "QiChallenge2": [
+   "Plantas Qi",
+   "Qi's Crop"
+  ],
+  "QiChallenge3": [
+   "Vamos jogar um jogo",
+   "Let's Play A Game"
+  ],
+  "QiChallenge4": [
+   "Quatro Pedras Preciosas",
+   "Four Precious Stones"
+  ],
+  "QiChallenge5": [
+   "Desafio Faminto de Qi",
+   "Qi's Hungry Challenge"
+  ],
+  "QiChallenge6": [
+   "Cozinha Qi",
+   "Qi's Cuisine"
+  ],
+  "QiChallenge7": [
+   "Bondade de Qi",
+   "Qi's Kindness"
+  ],
+  "QiChallenge8": [
+   "Família Extendida",
+   "Extended Family"
+  ],
+  "QiChallenge9": [
+   "Perigo nas Profundezas",
+   "Danger In The Deep"
+  ],
+  "QiChallenge10": [
+   "Invasão na Caverna da Caveira",
+   "Skull Cavern Invasion"
+  ],
+  "QiChallenge12": [
+   "Granja Prismática de Qi",
+   "Qi's Prismatic Grange"
+  ]
+ }
+}
